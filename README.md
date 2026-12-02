@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://fullcycle.com.br/" target="blank"><img src="https://fullcycle.com.br/wp-content/themes/fullcycle/assets/images/logo-fc.svg"/></a>
+  <a href="https://fullcycle.com.br/" target="blank"><img src="https://fullcycle.com.br//assets/img/logo-fc.svg"/></a>
 </p>
 
 # Guia/Tutorial rápido do WSL2 + Docker
